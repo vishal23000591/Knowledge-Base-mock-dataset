@@ -1,0 +1,288 @@
+[
+  {
+    "flight_id": "SL-101",
+    "airline_name": "INYA AI AIRLINES",
+    "origin_iata": "DEL",
+    "destination_iata": "BOM",
+    "departure_time_local": "06:00",
+    "arrival_time_local": "08:15",
+    "duration_minutes": 135,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 4500 },
+      { "fare_family": "Business", "base_fare_inr": 8500 },
+      { "fare_family": "First", "base_fare_inr": 12500 }
+    ]
+  },
+  {
+    "flight_id": "SL-102",
+    "airline_name": "INYA AI AIRLINES",
+    "origin_iata": "DEL",
+    "destination_iata": "BOM",
+    "departure_time_local": "12:30",
+    "arrival_time_local": "14:45",
+    "duration_minutes": 135,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5200 },
+      { "fare_family": "Business", "base_fare_inr": 9500 },
+      { "fare_family": "First", "base_fare_inr": 14000 }
+    ]
+  },
+  {
+    "flight_id": "AI-501",
+    "airline_name": "Air India",
+    "origin_iata": "DEL",
+    "destination_iata": "BLR",
+    "departure_time_local": "07:00",
+    "arrival_time_local": "09:30",
+    "duration_minutes": 150,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 6000 },
+      { "fare_family": "Business", "base_fare_inr": 12000 },
+      { "fare_family": "First", "base_fare_inr": 18000 }
+    ]
+  },
+  {
+    "flight_id": "AI-502",
+    "airline_name": "Air India",
+    "origin_iata": "BOM",
+    "destination_iata": "DEL",
+    "departure_time_local": "18:15",
+    "arrival_time_local": "20:45",
+    "duration_minutes": 150,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 6100 },
+      { "fare_family": "Business", "base_fare_inr": 12300 },
+      { "fare_family": "First", "base_fare_inr": 18200 }
+    ]
+  },
+  {
+    "flight_id": "6E-701",
+    "airline_name": "IndiGo",
+    "origin_iata": "DEL",
+    "destination_iata": "MAA",
+    "departure_time_local": "09:00",
+    "arrival_time_local": "11:50",
+    "duration_minutes": 170,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5500 },
+      { "fare_family": "Business", "base_fare_inr": 11000 },
+      { "fare_family": "First", "base_fare_inr": 16000 }
+    ]
+  },
+  {
+    "flight_id": "6E-702",
+    "airline_name": "IndiGo",
+    "origin_iata": "MAA",
+    "destination_iata": "DEL",
+    "departure_time_local": "15:00",
+    "arrival_time_local": "17:50",
+    "duration_minutes": 170,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5600 },
+      { "fare_family": "Business", "base_fare_inr": 11200 },
+      { "fare_family": "First", "base_fare_inr": 16200 }
+    ]
+  },
+  {
+    "flight_id": "AI-601",
+    "airline_name": "Air India",
+    "origin_iata": "DEL",
+    "destination_iata": "HYD",
+    "departure_time_local": "06:30",
+    "arrival_time_local": "08:50",
+    "duration_minutes": 140,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5800 },
+      { "fare_family": "Business", "base_fare_inr": 11500 },
+      { "fare_family": "First", "base_fare_inr": 17000 }
+    ]
+  },
+  {
+    "flight_id": "SG-801",
+    "airline_name": "SpiceJet",
+    "origin_iata": "DEL",
+    "destination_iata": "BLR",
+    "departure_time_local": "14:00",
+    "arrival_time_local": "16:45",
+    "duration_minutes": 165,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5900 },
+      { "fare_family": "Business", "base_fare_inr": 11800 },
+      { "fare_family": "First", "base_fare_inr": 17500 }
+    ]
+  },
+  {
+    "flight_id": "SG-802",
+    "airline_name": "SpiceJet",
+    "origin_iata": "BLR",
+    "destination_iata": "DEL",
+    "departure_time_local": "18:30",
+    "arrival_time_local": "21:15",
+    "duration_minutes": 165,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 6000 },
+      { "fare_family": "Business", "base_fare_inr": 12000 },
+      { "fare_family": "First", "base_fare_inr": 18000 }
+    ]
+  },
+  {
+    "flight_id": "6E-901",
+    "airline_name": "IndiGo",
+    "origin_iata": "DEL",
+    "destination_iata": "GOI",
+    "departure_time_local": "07:15",
+    "arrival_time_local": "09:45",
+    "duration_minutes": 150,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5300 },
+      { "fare_family": "Business", "base_fare_inr": 10600 },
+      { "fare_family": "First", "base_fare_inr": 15500 }
+    ]
+  },
+  {
+    "flight_id": "SG-1001",
+    "airline_name": "SpiceJet",
+    "origin_iata": "GOI",
+    "destination_iata": "DEL",
+    "departure_time_local": "11:00",
+    "arrival_time_local": "13:30",
+    "duration_minutes": 150,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5400 },
+      { "fare_family": "Business", "base_fare_inr": 10800 },
+      { "fare_family": "First", "base_fare_inr": 15800 }
+    ]
+  },
+
+  {
+    "flight_id": "AI-701",
+    "airline_name": "Air India",
+    "origin_iata": "MAA",
+    "destination_iata": "DEL",
+    "departure_time_local": "06:30",
+    "arrival_time_local": "09:00",
+    "duration_minutes": 150,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5800 },
+      { "fare_family": "Business", "base_fare_inr": 11500 },
+      { "fare_family": "First", "base_fare_inr": 17000 }
+    ]
+  },
+  {
+    "flight_id": "6E-801",
+    "airline_name": "IndiGo",
+    "origin_iata": "MAA",
+    "destination_iata": "BLR",
+    "departure_time_local": "08:15",
+    "arrival_time_local": "09:45",
+    "duration_minutes": 90,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 4500 },
+      { "fare_family": "Business", "base_fare_inr": 9000 },
+      { "fare_family": "First", "base_fare_inr": 13500 }
+    ]
+  },
+  {
+    "flight_id": "SG-901",
+    "airline_name": "SpiceJet",
+    "origin_iata": "MAA",
+    "destination_iata": "BOM",
+    "departure_time_local": "10:00",
+    "arrival_time_local": "12:20",
+    "duration_minutes": 140,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5200 },
+      { "fare_family": "Business", "base_fare_inr": 10400 },
+      { "fare_family": "First", "base_fare_inr": 15600 }
+    ]
+  },
+  {
+    "flight_id": "AI-702",
+    "airline_name": "Air India",
+    "origin_iata": "MAA",
+    "destination_iata": "HYD",
+    "departure_time_local": "13:30",
+    "arrival_time_local": "15:00",
+    "duration_minutes": 90,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 4000 },
+      { "fare_family": "Business", "base_fare_inr": 8000 },
+      { "fare_family": "First", "base_fare_inr": 12000 }
+    ]
+  },
+  {
+    "flight_id": "6E-802",
+    "airline_name": "IndiGo",
+    "origin_iata": "MAA",
+    "destination_iata": "GOI",
+    "departure_time_local": "15:45",
+    "arrival_time_local": "17:25",
+    "duration_minutes": 100,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 4700 },
+      { "fare_family": "Business", "base_fare_inr": 9400 },
+      { "fare_family": "First", "base_fare_inr": 14100 }
+    ]
+  },
+  {
+    "flight_id": "SG-902",
+    "airline_name": "SpiceJet",
+    "origin_iata": "MAA",
+    "destination_iata": "AMD",
+    "departure_time_local": "18:00",
+    "arrival_time_local": "20:30",
+    "duration_minutes": 150,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 5900 },
+      { "fare_family": "Business", "base_fare_inr": 11800 },
+      { "fare_family": "First", "base_fare_inr": 17700 }
+    ]
+  },
+  {
+    "flight_id": "AI-703",
+    "airline_name": "Air India",
+    "origin_iata": "MAA",
+    "destination_iata": "COK",
+    "departure_time_local": "07:20",
+    "arrival_time_local": "08:40",
+    "duration_minutes": 80,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 3500 },
+      { "fare_family": "Business", "base_fare_inr": 7000 },
+      { "fare_family": "First", "base_fare_inr": 10500 }
+    ]
+  },
+  {
+    "flight_id": "6E-803",
+    "airline_name": "IndiGo",
+    "origin_iata": "MAA",
+    "destination_iata": "DEL",
+    "departure_time_local": "19:30",
+    "arrival_time_local": "22:00",
+    "duration_minutes": 150,
+    "stops": 0,
+    "available_fares": [
+      { "fare_family": "Economy", "base_fare_inr": 6000 },
+      { "fare_family": "Business", "base_fare_inr": 12000 },
+      { "fare_family": "First", "base_fare_inr": 18000 }
+    ]
+  }
+]

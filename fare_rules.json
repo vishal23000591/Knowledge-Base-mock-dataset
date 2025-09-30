@@ -1,0 +1,62 @@
+{
+  "Economy": {
+    "cancellation_policy": {
+      "gt_72_hours": {
+        "fee_per_passenger": 2000,
+        "is_refundable": true
+      },
+      "24_to_72_hours": {
+        "fee_per_passenger": 3500,
+        "is_refundable": true
+      },
+      "lt_24_hours": {
+        "fee_per_passenger": 5000,
+        "is_refundable": false
+      }
+    },
+    "change_fee_per_passenger": 2500,
+    "checked_baggage_allowance": "15kg",
+    "seat_selection_fee": 500,
+    "meal_included": false
+  },
+  "Business": {
+    "cancellation_policy": {
+      "gt_72_hours": {
+        "fee_per_passenger": 0,
+        "is_refundable": true
+      },
+      "24_to_72_hours": {
+        "fee_per_passenger": 1000,
+        "is_refundable": true
+      },
+      "lt_24_hours": {
+        "fee_per_passenger": 2000,
+        "is_refundable": true
+      }
+    },
+    "change_fee_per_passenger": 1000,
+    "checked_baggage_allowance": "40kg",
+    "seat_selection_fee": 0,
+    "meal_included": true
+  },
+  "First": {
+    "cancellation_policy": {
+      "gt_72_hours": {
+        "fee_per_passenger": 0,
+        "is_refundable": true
+      },
+      "24_to_72_hours": {
+        "fee_per_passenger": 0,
+        "is_refundable": true
+      },
+      "lt_24_hours": {
+        "fee_per_passenger": 1000,
+        "is_refundable": true
+      }
+    },
+    "change_fee_per_passenger": 0,
+    "checked_baggage_allowance": "50kg",
+    "seat_selection_fee": 0,
+    "meal_included": true
+  }
+}
